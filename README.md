@@ -1,3 +1,39 @@
+🛠️ ALPHA SOFTWARE UNDER CONSTRUCTION — Use at your own risk. Backwards compatibility not guaranteed.
+
+```text
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                                                                              ║
+║                     ██╗   ██╗███╗   ██╗██████╗ ███████╗██████╗              ║
+║                     ██║   ██║████╗  ██║██╔══██╗██╔════╝██╔══██╗             ║
+║                     ██║   ██║██╔██╗ ██║██║  ██║█████╗  ██████╔╝             ║
+║                     ██║   ██║██║╚██╗██║██║  ██║██╔══╝  ██╔══██╗             ║
+║                     ╚██████╔╝██║ ╚████║██████╔╝███████╗██║  ██║             ║
+║                      ╚═════╝ ╚═╝  ╚═══╝╚═════╝ ╚══════╝╚═╝  ╚═╝             ║
+║                                                                              ║
+║                     ██████╗ ██████╗ ███╗   ██╗███████╗████████╗██████╗      ║
+║                    ██╔════╝██╔═══██╗████╗  ██║██╔════╝╚══██╔══╝██╔══██╗     ║
+║                    ██║     ██║   ██║██╔██╗ ██║███████╗   ██║   ██████╔╝     ║
+║                    ██║     ██║   ██║██║╚██╗██║╚════██║   ██║   ██╔══██╗     ║
+║                    ╚██████╗╚██████╔╝██║ ╚████║███████║   ██║   ██║  ██║     ║
+║                     ╚═════╝ ╚═════╝ ╚═╝  ╚═══╝╚══════╝   ╚═╝   ╚═╝  ╚═╝     ║
+║                                                                              ║
+║                     █████╗ ██╗     ██████╗ ██╗  ██╗ █████╗                  ║
+║                    ██╔══██╗██║     ██╔══██╗██║  ██║██╔══██╗                 ║
+║                    ███████║██║     ██████╔╝███████║███████║                 ║
+║                    ██╔══██║██║     ██╔═══╝ ██╔══██║██╔══██║                 ║
+║                    ██║  ██║███████╗██║     ██║  ██║██║  ██║                 ║
+║                    ╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝                 ║
+║                                                                              ║
+║                    ╔══════════════════════════════════════╗                  ║
+║                    ║     ⚠️  ALPHA SOFTWARE  ⚠️           ║                  ║
+║                    ║  EXPECT BREAKING CHANGES & BUGS     ║                  ║
+║                    ║  NOT READY FOR PRODUCTION USE       ║                  ║
+║                    ╚══════════════════════════════════════╝                  ║
+║                                                                              ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+```
+
+---
 [![Windows Build Status](https://github.com/projectM-visualizer/projectm/actions/workflows/build_windows.yml/badge.svg?branch=master)](https://github.com/projectM-visualizer/projectm/actions/workflows/build_windows.yml)
 [![Linux Build Status](https://github.com/projectM-visualizer/projectm/actions/workflows/build_linux.yml/badge.svg?branch=master)](https://github.com/projectM-visualizer/projectm/actions/workflows/build_linux.yml)
 [![macOS Build Status](https://github.com/projectM-visualizer/projectm/actions/workflows/build_osx.yml/badge.svg?branch=master)](https://github.com/projectM-visualizer/projectm/actions/workflows/build_osx.yml)
