@@ -61,3 +61,10 @@ cmake-build-*
 .idea
 .aider*
 **/build_output/
+
+# Local build outputs
+glew_local/
+build_msvc/
+build_test/
+build_upstream/
+.jules/
