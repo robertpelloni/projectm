@@ -68,3 +68,9 @@ build_msvc/
 build_test/
 build_upstream/
 .jules/
+
+# CMake build output (never track)
+build/
+**/build/
+CMakeCache.txt
+CMakeFiles/
